@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Explorer</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-b from-gray-50 to-purple-50 min-h-screen">
+
+    <!-- HEADER -->
+    <header class="bg-gradient-to-r from-purple-900 to-gray-900 text-white shadow-lg">
+        <div class="max-w-6xl mx-auto px-6 py-10 text-center">
+            <h1 class="text-5xl font-bold">🎵 Music Explorer</h1>
+            <p class="mt-3 text-lg text-gray-200">
+                Descubra músicas, álbuns e artistas usando a iTunes API
+            </p>
+        </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="max-w-6xl mx-auto p-6">
+
+        <!-- SEARCH -->
+        <section class="bg-white rounded-2xl shadow-lg p-6">
+
+            <h2 class="text-2xl font-bold text-purple-800 text-center mb-5">
+                Pesquisar Artista
+            </h2>
+
+            <div class="flex flex-col md:flex-row gap-4">
+
+                <input
+                    id="pesquisa"
+                    type="text"
+                    placeholder="Ex: Avril Lavigne, TWICE..."
+                    class="flex-1 border rounded-xl p-3 focus:ring-2 focus:ring-purple-600 outline-none">
+
+                <button
+                    id="buscar"
+                    class="bg-purple-800 hover:bg-purple-700 text-white px-8 py-3 rounded-xl transition">
+                    Pesquisar
+                </button>
+
+            </div>
+
+            <!-- STATUS -->
+            <p id="status" class="text-center mt-4 text-gray-500"></p>
+
+        </section>
+
+        <!-- QUICK SEARCH -->
+        <section class="mt-8">
+            <h2 class="text-xl font-semibold text-purple-800 mb-4">Pesquisas rápidas</h2>
+
+            <div class="flex flex-wrap gap-3">
+
+                <button class="artista bg-purple-100 hover:bg-purple-200 px-4 py-2 rounded-full">Avril Lavigne</button>
+                <button class="artista bg-purple-100 hover:bg-purple-200 px-4 py-2 rounded-full">TWICE</button>
+                <button class="artista bg-purple-100 hover:bg-purple-200 px-4 py-2 rounded-full">BLACKPINK</button>
+                <button class="artista bg-purple-100 hover:bg-purple-200 px-4 py-2 rounded-full">ILLIT</button>
+                <button class="artista bg-purple-100 hover:bg-purple-200 px-4 py-2 rounded-full">Olivia Rodrigo</button>
+
+            </div>
+        </section>
+
+        <!-- RESULTS -->
+        <section class="mt-10">
+
+            <div class="flex justify-between items-center mb-4">
+                <h2 class="text-2xl font-bold text-purple-800">Resultados</h2>
+                <span id="count" class="text-gray-600"></span>
+            </div>
+
+            <div id="resultado" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+        </section>
+
+    </main>
+
+    <footer class="mt-12 bg-gray-900 text-white text-center py-5">
+        <p>Desenvolvido por Emerson Ferreira</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
